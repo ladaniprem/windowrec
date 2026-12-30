@@ -78,6 +78,10 @@ Build from source (see [Development](#development)) or download a prebuilt Windo
 
 - **Landing page:** <https://windowrec-landing-jlgz.onrender.com/> — installer, portable zip and
   browser extension.
+- **GitHub Releases:** <https://github.com/ladaniprem/windowrec/releases/latest> — download the
+  installer (`WindowRec.Setup.1.0.0-x64.exe`), portable build
+  (`WindowRec-1.0.0-win-x64-portable.zip`) and browser extension
+  (`windowrec-extension.zip`).
 - **Local artifacts:** `public/downloads/WindowRec.Setup.1.0.0-x64.exe` (installer),
   `public/downloads/WindowRec-1.0.0-win-x64-portable.zip` (no install),
   `public/downloads/windowrec-extension.zip`, and `release/web-1.0.0/site/` for self-hosting.
