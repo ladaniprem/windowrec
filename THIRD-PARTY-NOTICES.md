@@ -1,10 +1,10 @@
 # Third-party notices
 
-WindowRec is MIT licensed (see [LICENSE](LICENSE)). WindowRec includes code derived from the
-OpenScreen project, also MIT licensed — Copyright (c) 2025 Siddharth Vaddem and
-Copyright (c) 2025–2026 OpenScreen contributors. The installers additionally bundle the
-third-party components below. This file ships inside the application resources and
-satisfies the attribution and source-offer obligations that come with them.
+WindowRec is MIT licensed — Copyright (c) 2026 Ladani Prem (see [LICENSE](LICENSE)).
+WindowRec includes code derived from the OpenScreen project, also MIT licensed — Copyright
+(c) 2025 Siddharth Vaddem and Copyright (c) 2025–2026 OpenScreen contributors. The installers
+additionally bundle the third-party components below. This file ships inside the application
+resources and satisfies the attribution and source-offer obligations that come with them.
 
 npm dependencies are not listed here. Their code ships bundled inside the
 application by Vite, and their licence texts are in `THIRD-PARTY-LICENSES.txt`,
