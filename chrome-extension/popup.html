@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>WindowRec Recorder</title>
+		<link rel="stylesheet" href="popup.css" />
+	</head>
+	<body>
+		<header class="head">
+			<div class="brand">
+				<img src="icons/icon48.png" width="28" height="28" alt="" />
+				<div>
+					<h1>WindowRec</h1>
+					<p class="sub">Browser recorder</p>
+				</div>
+			</div>
+			<span class="badge" id="badge" data-status="idle">Ready</span>
+		</header>
+
+		<main class="body">
+			<section class="status-card" id="statusCard" data-status="idle">
+				<div class="status-line">
+					<span class="dot" id="dot" aria-hidden="true"></span>
+					<span class="status-text" id="statusText">Ready to record</span>
+					<span class="timer" id="timer" hidden>00:00</span>
+				</div>
+				<p class="status-hint" id="statusHint">
+					Pick what to record. The recording bar floats on screen.
+				</p>
+				<div class="status-actions" id="statusActions" hidden>
+					<button type="button" class="btn btn-soft" id="pauseBtn">Pause</button>
+					<button type="button" class="btn btn-danger" id="stopBtn">Stop</button>
+					<button type="button" class="btn btn-ghost" id="cancelBtn">Cancel</button>
+				</div>
+			</section>
+
+			<section class="choices" id="choices">
+				<div class="section-title">New recording</div>
+				<label class="check">
+					<input type="checkbox" id="tabAudio" checked />
+					<span>Include tab audio</span>
+				</label>
+				<label class="check">
+					<input type="checkbox" id="micAudio" />
+					<span>Include microphone (voice)</span>
+				</label>
+				<button type="button" class="btn btn-primary" id="recordTabBtn">
+					<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+						<circle cx="12" cy="12" r="5.5" fill="currentColor" />
+					</svg>
+					Record this tab
+				</button>
+				<button type="button" class="btn btn-secondary" id="recordScreenBtn">
+					<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+						<rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+						<path d="M8 20h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+					</svg>
+					Record screen or window
+				</button>
+			</section>
+
+			<section class="last" id="lastSection" hidden>
+				<span class="last-label">Last recording</span>
+				<button type="button" class="link-btn" id="openLastBtn">Open preview</button>
+			</section>
+
+			<section class="app-card">
+				<h2>Editor, AI &amp; MCP</h2>
+				<p class="app-copy">
+					The extension only records. Trimming, captions, AI edits and MCP live in
+					<strong>WindowRec for Windows</strong>.
+				</p>
+				<div class="app-actions">
+					<button type="button" class="btn btn-brand" id="openAppBtn">Open WindowRec</button>
+					<a class="btn btn-ghost" id="downloadLink" href="#" target="_blank" rel="noreferrer">
+						Download
+					</a>
+				</div>
+
+				<div class="mcp-block">
+					<div class="mcp-label">MCP server</div>
+					<div class="mcp-row">
+						<code id="mcpUrl">http://127.0.0.1:47821/mcp</code>
+						<button type="button" class="link-btn" id="copyMcpBtn">Copy</button>
+					</div>
+					<div class="mcp-actions">
+						<button type="button" class="link-btn" id="openMcpBtn" aria-expanded="false" aria-controls="mcpSteps">
+							How to connect
+						</button>
+						<a class="link-btn" id="mcpGuideLink" href="#" target="_blank" rel="noreferrer">
+							MCP guide
+						</a>
+					</div>
+					<ol class="mcp-steps" id="mcpSteps" hidden>
+						<li>Open WindowRec → <strong>Settings → AI → MCP</strong>.</li>
+						<li>Turn the server on and copy its token.</li>
+						<li>Add the URL above in your AI tool with <code>Authorization: Bearer &lt;token&gt;</code>.</li>
+					</ol>
+					<p class="mcp-hint">Start it in WindowRec → Settings → AI → MCP and copy the token.</p>
+				</div>
+
+				<p class="fallback" id="appFallback" hidden>
+					Nothing opened? The app may not be installed —
+					<a href="#" id="fallbackDownloadLink" target="_blank" rel="noreferrer">download WindowRec for Windows</a>.
+				</p>
+			</section>
+		</main>
+
+		<script type="module" src="popup.js"></script>
+	</body>
+</html>

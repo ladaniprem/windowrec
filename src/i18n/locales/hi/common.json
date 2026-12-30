@@ -1,0 +1,86 @@
+{
+	"actions": {
+		"cancel": "रद्द करें",
+		"tryAgain": "पुनः प्रयास करें",
+		"save": "सहेजें",
+		"delete": "हटाएं",
+		"close": "बंद करें",
+		"resetToDefault": "डिफ़ॉल्ट पर लौटाएं",
+		"share": "चुनें",
+		"done": "हो गया",
+		"open": "खोलें",
+		"hideBar": "Hide recording bar",
+		"showBar": "Show recording bar",
+		"checkForUpdates": "अपडेट जांचें",
+		"update": "अपडेट करें",
+		"updateTo": "{{version}} पर अपडेट करें",
+		"usagePing": "Send Anonymous Usage Count",
+		"viewRelease": "रिलीज़ देखें",
+		"downloadUpdate": "अपडेट डाउनलोड करें",
+		"restartNow": "अभी रीस्टार्ट करें",
+		"upload": "अपलोड करें",
+		"export": "एक्सपोर्ट करें",
+		"showInFolder": "फ़ोल्डर में दिखाएं",
+		"file": "फ़ाइल",
+		"edit": "संपादित करें",
+		"view": "देखें",
+		"window": "विंडो",
+		"help": "सहायता",
+		"quit": "बाहर निकलें",
+		"stopRecording": "रिकॉर्डिंग रोकें",
+		"undo": "पूर्ववत करें",
+		"redo": "फिर से करें",
+		"cut": "काटें",
+		"copy": "कॉपी करें",
+		"paste": "पेस्ट करें",
+		"selectAll": "सभी चुनें",
+		"minimize": "छोटा करें",
+		"reload": "रीलोड करें",
+		"forceReload": "ज़बरदस्ती रीलोड करें",
+		"toggleDevTools": "डेवलपर टूल्स टॉगल करें",
+		"actualSize": "वास्तविक आकार",
+		"zoomIn": "ज़ूम इन",
+		"zoomOut": "ज़ूम आउट",
+		"toggleFullScreen": "फुल स्क्रीन टॉगल करें",
+		"recordingStatus": "रिकॉर्डिंग: {{source}}",
+		"about": "WindowRec के बारे में",
+		"services": "सेवाएं",
+		"hide": "WindowRec छिपाएं",
+		"hideOthers": "अन्य छिपाएं",
+		"unhide": "सभी दिखाएं",
+		"saveDiagnostics": "डायग्नोस्टिक्स सहेजें",
+		"starOnGithub": "GitHub पर स्टार दें",
+		"permissions": "अनुमतियां…",
+		"closeNotification": "सूचना बंद करें"
+	},
+	"updates": {
+		"available": "WindowRec {{latestVersion}} उपलब्ध है। आप {{currentVersion}} उपयोग कर रहे हैं।",
+		"current": "WindowRec अप टू डेट है ({{currentVersion}})।",
+		"readyToInstall": "WindowRec {{latestVersion}} डाउनलोड हो गया है। इंस्टॉल पूरा करने के लिए रीस्टार्ट करें।",
+		"blockedRecording": "अपडेट इंस्टॉल करने से पहले अपनी रिकॉर्डिंग पूरी करें।",
+		"blockedLocation": "अपडेट से पहले WindowRec को अपने Applications फ़ोल्डर में ले जाएं।",
+		"failed": "अपडेट जांचा नहीं जा सका।",
+		"downloadFailed": "अपडेट डाउनलोड नहीं हो सका।"
+	},
+	"usagePing": {
+		"notSaved": "WindowRec यह विकल्प सहेज नहीं सका, इसलिए यह अपरिवर्तित है।"
+	},
+	"units": {
+		"pixelsPerSecond": "{{value}} px/से",
+		"pixels": "{{value}} px"
+	},
+	"locale": {
+		"name": "हिन्दी",
+		"short": "HI"
+	},
+	"recordingSource": {
+		"window": "विंडो",
+		"screen": "स्क्रीन",
+		"virtual": "वर्चुअल डिस्प्ले",
+		"unknown": "स्क्रीन रिकॉर्डिंग"
+	},
+	"presenterOverlay": {
+		"interruptedTitle": "कैमरा रिकॉर्डिंग अधूरी हो सकती है",
+		"interruptedDescription": "Presenter Overlay ने कैमरा बाधित किया हो सकता है। इसे बंद करके फिर से रिकॉर्ड करें।"
+	}
+}

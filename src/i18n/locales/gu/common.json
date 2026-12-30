@@ -1,0 +1,86 @@
+{
+	"actions": {
+		"cancel": "રદ કરો",
+		"tryAgain": "ફરીથી પ્રયાસ કરો",
+		"save": "સાચવો",
+		"delete": "કાઢી નાખો",
+		"close": "બંધ કરો",
+		"resetToDefault": "ડિફૉલ્ટ પર રીસેટ કરો",
+		"share": "પસંદ કરો",
+		"done": "થઈ ગયું",
+		"open": "ખોલો",
+		"hideBar": "Hide recording bar",
+		"showBar": "Show recording bar",
+		"checkForUpdates": "અપડેટ તપાસો",
+		"update": "અપડેટ કરો",
+		"updateTo": "{{version}} પર અપડેટ કરો",
+		"usagePing": "Send Anonymous Usage Count",
+		"viewRelease": "રિલીઝ જુઓ",
+		"downloadUpdate": "અપડેટ ડાઉનલોડ કરો",
+		"restartNow": "હમણાં જ રીસ્ટાર્ટ કરો",
+		"upload": "અપલોડ કરો",
+		"export": "એક્સપોર્ટ કરો",
+		"showInFolder": "ફોલ્ડરમાં બતાવો",
+		"file": "ફાઇલ",
+		"edit": "સંપાદિત કરો",
+		"view": "જુઓ",
+		"window": "વિન્ડો",
+		"help": "મદદ",
+		"quit": "બહાર નીકળો",
+		"stopRecording": "રેકોર્ડિંગ બંધ કરો",
+		"undo": "પૂર્વવત્ કરો",
+		"redo": "ફરી કરો",
+		"cut": "કાપો",
+		"copy": "કૉપિ કરો",
+		"paste": "પેસ્ટ કરો",
+		"selectAll": "બધું પસંદ કરો",
+		"minimize": "નાનું કરો",
+		"reload": "રીલોડ કરો",
+		"forceReload": "ફોર્સ રીલોડ કરો",
+		"toggleDevTools": "ડેવલપર ટૂલ્સ ટૉગલ કરો",
+		"actualSize": "વાસ્તવિક માપ",
+		"zoomIn": "ઝૂમ ઇન",
+		"zoomOut": "ઝૂમ આઉટ",
+		"toggleFullScreen": "ફુલ સ્ક્રીન ટૉગલ કરો",
+		"recordingStatus": "રેકોર્ડિંગ: {{source}}",
+		"about": "WindowRec વિશે",
+		"services": "સેવાઓ",
+		"hide": "WindowRec છુપાવો",
+		"hideOthers": "અન્ય છુપાવો",
+		"unhide": "બધું બતાવો",
+		"saveDiagnostics": "ડાયગ્નોસ્ટિક્સ સાચવો",
+		"starOnGithub": "GitHub પર સ્ટાર કરો",
+		"permissions": "પરવાનગીઓ…",
+		"closeNotification": "સૂચના બંધ કરો"
+	},
+	"updates": {
+		"available": "WindowRec {{latestVersion}} ઉપલબ્ધ છે. તમે {{currentVersion}} વાપરી રહ્યા છો.",
+		"current": "WindowRec અપ ટુ ડેટ છે ({{currentVersion}}).",
+		"readyToInstall": "WindowRec {{latestVersion}} ડાઉનલોડ થઈ ગયું છે. ઇન્સ્ટોલ પૂર્ણ કરવા રીસ્ટાર્ટ કરો.",
+		"blockedRecording": "અપડેટ ઇન્સ્ટોલ કરતાં પહેલાં તમારું રેકોર્ડિંગ પૂરું કરો.",
+		"blockedLocation": "અપડેટ પહેલાં WindowRec ને તમારા Applications ફોલ્ડરમાં ખસેડો.",
+		"failed": "અપડેટ તપાસી શકાયું નહીં.",
+		"downloadFailed": "અપડેટ ડાઉનલોડ થઈ શક્યું નહીં."
+	},
+	"usagePing": {
+		"notSaved": "WindowRec આ પસંદગી સાચવી શક્યું નહીં, તેથી તે અબદલ છે."
+	},
+	"units": {
+		"pixelsPerSecond": "{{value}} px/સે",
+		"pixels": "{{value}} px"
+	},
+	"locale": {
+		"name": "ગુજરાતી",
+		"short": "GU"
+	},
+	"recordingSource": {
+		"window": "વિન્ડો",
+		"screen": "સ્ક્રીન",
+		"virtual": "વર્ચ્યુઅલ ડિસ્પ્લે",
+		"unknown": "સ્ક્રીન રેકોર્ડિંગ"
+	},
+	"presenterOverlay": {
+		"interruptedTitle": "કૅમેરા રેકોર્ડિંગ અધૂરું હોઈ શકે",
+		"interruptedDescription": "Presenter Overlay એ કૅમેરા વિક્ષેપિત કર્યો હોઈ શકે. તેને બંધ કરીને ફરી રેકોર્ડ કરો."
+	}
+}

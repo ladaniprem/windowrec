@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>WindowRec — recording ready</title>
+		<link rel="stylesheet" href="result.css" />
+	</head>
+	<body>
+		<main class="card">
+			<header class="head">
+				<img src="icons/icon48.png" width="36" height="36" alt="" />
+				<div class="head-text">
+					<h1>Recording saved in your browser</h1>
+					<p class="sub" id="subtitle">Loading recording…</p>
+				</div>
+				<button type="button" class="btn btn-ghost" id="recordAgainBtn">Record another</button>
+			</header>
+
+			<section class="stage" id="stage">
+				<video id="preview" controls playsinline></video>
+				<p class="empty" id="emptyMessage" hidden></p>
+			</section>
+
+			<section class="details" id="details" hidden>
+				<div class="meta">
+					<span class="pill" id="metaSource"></span>
+					<span class="pill" id="metaDuration"></span>
+					<span class="pill" id="metaSize"></span>
+				</div>
+				<label class="field">
+					<span>File name</span>
+					<input type="text" id="filenameInput" spellcheck="false" />
+				</label>
+				<div class="actions">
+					<button type="button" class="btn btn-brand" id="openInAppBtn">
+						<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+							<path d="M14 4h6v6M20 4l-9 9M11 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+						</svg>
+						<span id="openInAppLabel">Open in WindowRec</span>
+					</button>
+					<button type="button" class="btn btn-primary" id="saveBtn">
+						<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+							<path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+						</svg>
+						Save video (.webm)
+					</button>
+					<button type="button" class="btn btn-soft" id="deleteBtn">Delete from browser</button>
+				</div>
+				<div class="formats" aria-label="Export formats">
+					<span class="formats-label">Export formats</span>
+					<div class="format-chips">
+						<button type="button" class="chip" id="fmtMp4" title="Export MP4 in WindowRec">MP4</button>
+						<button type="button" class="chip" id="fmtGif" title="Export GIF in WindowRec">GIF</button>
+						<button type="button" class="chip chip-on" id="fmtWebm" title="Save the recording (.webm)">WebM</button>
+						<button type="button" class="chip" id="fmtFrames" title="Export frames in WindowRec">Frames</button>
+					</div>
+					<p class="formats-hint">
+						WebM saves straight from the browser. MP4, GIF and frames export in the
+						WindowRec app — those chips open this recording there.
+					</p>
+				</div>
+				<p class="handoff-note" id="handoffNote" hidden></p>
+				<p class="handoff-fallback" id="handoffFallback" hidden>
+					WindowRec didn't open. It may not be installed yet —
+					<a href="https://windowrec.app/" id="downloadFallbackLink" target="_blank" rel="noreferrer">
+						download WindowRec for Windows
+					</a>, then run the install and click <strong>Open in WindowRec</strong> again.
+				</p>
+			</section>
+
+			<section class="edit-card">
+				<h2>Edit this video with AI</h2>
+				<p>
+					The browser extension only records. Editing, AI edits, transcripts and MCP
+					connections live in the free <strong>WindowRec desktop app for Windows</strong>.
+				</p>
+				<ol>
+					<li>
+						Click <strong>Open in WindowRec</strong> above: the file is saved and handed to
+						the app, which imports it into the editor.
+					</li>
+					<li>
+						No app yet?
+						<a href="https://windowrec.app/" id="downloadLink" target="_blank" rel="noreferrer">
+							Download WindowRec
+						</a>
+						(free, open source, Windows 10/11) and install it.
+					</li>
+					<li>Prefer saving by hand? <strong>Save video (.webm)</strong>, then Import media in WindowRec.</li>
+				</ol>
+
+				<div class="mcp-block">
+					<div class="mcp-head">
+						<span class="mcp-label">Connect an AI with MCP</span>
+						<code id="mcpUrl">http://127.0.0.1:47821/mcp</code>
+					</div>
+					<p class="mcp-copy">
+						In WindowRec open Settings → AI → MCP to start the local server and copy the
+						token, then connect your AI client to the URL above — it can then edit this
+						project, record takes and export for you.
+					</p>
+					<div class="mcp-actions">
+						<button type="button" class="btn btn-soft btn-small" id="openMcpBtn">
+							Open MCP settings in WindowRec
+						</button>
+						<a class="link-btn" href="https://windowrec.app/#faq-ai" target="_blank" rel="noreferrer">
+							MCP guide
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+		<script type="module" src="result.js"></script>
+	</body>
+</html>

@@ -1,0 +1,38 @@
+{
+	"manifest_version": 3,
+	"name": "WindowRec Screen Recorder",
+	"short_name": "WindowRec",
+	"version": "1.0.1",
+	"description": "Record a browser tab, screen or window with the WindowRec recording bar. Save and preview the video, then continue editing in the free WindowRec desktop app for Windows.",
+	"minimum_chrome_version": "116",
+	"permissions": [
+		"activeTab",
+		"tabCapture",
+		"desktopCapture",
+		"audioCapture",
+		"offscreen",
+		"storage",
+		"downloads",
+		"system.display"
+	],
+	"background": {
+		"service_worker": "background.js",
+		"type": "module"
+	},
+	"action": {
+		"default_popup": "popup.html",
+		"default_title": "WindowRec Recorder",
+		"default_icon": {
+			"16": "icons/icon16.png",
+			"32": "icons/icon32.png",
+			"48": "icons/icon48.png",
+			"128": "icons/icon128.png"
+		}
+	},
+	"icons": {
+		"16": "icons/icon16.png",
+		"32": "icons/icon32.png",
+		"48": "icons/icon48.png",
+		"128": "icons/icon128.png"
+	}
+}

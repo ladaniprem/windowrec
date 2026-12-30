@@ -1,0 +1,32 @@
+root = true
+
+# Repo-wide defaults. JS/TS/JSON follow biome.json (tabs, LF, double quotes,
+# 100-column lines); .gitattributes pins LF for the source/native extensions.
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# JSON stays tab-indented like the source; the size is the tab width.
+[*.{json,json5,yml,yaml}]
+indent_size = 2
+
+# HTML and the cloned landing page stylesheet use 2-space indentation.
+[*.{html,htm}]
+indent_style = space
+indent_size = 2
+
+[src/landing/*.css]
+indent_style = space
+indent_size = 2
+
+# Matches Biome's lineWidth for TS/JS sources.
+[*.{ts,tsx,js,jsx,mjs,cjs}]
+max_line_length = 100
+
+# Markdown prose keeps its trailing spaces (hard line breaks) and unwrapped lines.
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off

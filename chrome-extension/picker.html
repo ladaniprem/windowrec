@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>WindowRec — record screen or window</title>
+		<link rel="stylesheet" href="picker.css" />
+	</head>
+	<body>
+		<main class="card">
+			<header class="head">
+				<img src="icons/icon48.png" width="40" height="40" alt="" />
+				<div>
+					<span class="eyebrow">WindowRec</span>
+					<h1>Record screen or window</h1>
+					<p class="sub">The browser picker asks what to capture.</p>
+				</div>
+			</header>
+			<section class="panel">
+				<label class="check">
+					<input type="checkbox" id="systemAudio" checked />
+					<span>Include system audio (Windows)</span>
+				</label>
+				<label class="check">
+					<input type="checkbox" id="micAudio" />
+					<span>Include microphone (voice)</span>
+				</label>
+				<button type="button" class="btn btn-primary" id="chooseBtn">
+					Choose screen or window…
+				</button>
+				<p class="hint" id="hint">
+					After you pick, the floating recording bar appears with Pause and Stop. This
+					tab closes when the recording starts.
+				</p>
+			</section>
+			<footer class="foot">
+				<p>
+					Recording is saved and previewed in your browser. To <strong>edit it</strong> —
+					trim, zoom, captions, music, AI edits and MP4 export — use the free
+					<a href="https://windowrec.app/" target="_blank" rel="noreferrer">WindowRec desktop app for Windows</a>.
+				</p>
+			</footer>
+		</main>
+		<script type="module" src="picker.js"></script>
+	</body>
+</html>

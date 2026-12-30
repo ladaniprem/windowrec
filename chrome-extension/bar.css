@@ -1,0 +1,165 @@
+:root {
+	--bar-bg: #141922;
+	--bar-border: rgba(59, 130, 246, 0.24);
+	--ink: #f5f7fa;
+	--muted: #828c99;
+	--accent: #3b82f6;
+	--rec: #f87171;
+	--warn: #fbbf24;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	height: 100%;
+	font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+	background: transparent;
+	color: var(--ink);
+	overflow: hidden;
+}
+
+.bar {
+	height: 100%;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 14px;
+	background: var(--bar-bg);
+	border: 1px solid var(--bar-border);
+	border-radius: 18px;
+	box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+	user-select: none;
+}
+
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+}
+
+.brand img {
+	border-radius: 6px;
+	display: block;
+}
+
+.brand-name {
+	color: var(--ink);
+}
+
+.separator {
+	width: 1px;
+	height: 24px;
+	background: rgba(255, 255, 255, 0.1);
+}
+
+.status {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.rec-dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: var(--rec);
+	box-shadow: 0 0 0 4px rgba(248, 113, 113, 0.18);
+	animation: pulse 1.4s ease-in-out infinite;
+}
+
+.bar[data-status="paused"] .rec-dot {
+	background: var(--warn);
+	box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.18);
+	animation: none;
+}
+
+.bar[data-status="stopping"] .rec-dot,
+.bar[data-status="idle"] .rec-dot {
+	background: var(--muted);
+	box-shadow: none;
+	animation: none;
+}
+
+@keyframes pulse {
+	0%,
+	100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.45;
+	}
+}
+
+.timer {
+	font-variant-numeric: tabular-nums;
+	font-size: 14px;
+	font-weight: 600;
+	min-width: 48px;
+}
+
+.note {
+	font-size: 12px;
+	color: var(--muted);
+}
+
+.spacer {
+	flex: 1;
+}
+
+.ctrl {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	height: 32px;
+	padding: 0 10px;
+	border-radius: 10px;
+	border: 0;
+	background: transparent;
+	color: var(--muted);
+	font-size: 12.5px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 120ms ease, color 120ms ease;
+}
+
+.ctrl:hover {
+	background: rgba(255, 255, 255, 0.08);
+	color: var(--ink);
+}
+
+.ctrl:focus-visible {
+	outline: 2px solid rgba(59, 130, 246, 0.7);
+	outline-offset: 1px;
+}
+
+.ctrl.stop {
+	background: rgba(248, 113, 113, 0.14);
+	color: var(--rec);
+}
+
+.ctrl.stop:hover {
+	background: rgba(248, 113, 113, 0.26);
+	color: #fff;
+}
+
+.ctrl:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+
+.ctrl.cancel {
+	color: var(--muted);
+}
+
+.ctrl.cancel:hover {
+	background: rgba(251, 191, 36, 0.14);
+	color: var(--warn);
+}
