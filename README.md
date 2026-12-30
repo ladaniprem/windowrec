@@ -1,11 +1,27 @@
 # WindowRec
 
+<p align="center">
+  <img src="public/windowrec.png" alt="WindowRec logo" width="96" />
+</p>
+
 Record any window or your whole display on **Windows**, with system audio, microphone and
 webcam — then edit with a timeline, AI and an editorial composition panel, and export a
 polished video. Free, local-first and open source (MIT).
 
 - **Live landing page:** <https://windowrec-landing-jlgz.onrender.com/>
 - **Source:** <https://github.com/ladaniprem/windowrec>
+
+## Screenshots
+
+| Media library | Editor — AI chat + Composition |
+| --- | --- |
+| ![WindowRec media library](public/screenshot-media.png) | ![WindowRec editor with AI chat and right-side composition panel](public/screenshot-editor.png) |
+| **Record** | **AI settings + MCP server** |
+| ![WindowRec recording setup screen](public/screenshot-record.png) | ![WindowRec AI settings and MCP server controls](public/screenshot-ai-settings.png) |
+
+*Media shows clips and workspace files; Edit shows the editor with the AI assistant and the
+Composition panel; Record shows source/audio/camera controls; Settings shows the four AI
+providers and the local MCP server.*
 
 ## Features
 
